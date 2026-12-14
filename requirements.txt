@@ -1,0 +1,11 @@
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+openpyxl
+joblib
+jupyter
+optimal-omt==0.1.6
+ortools==9.14.6206
+gurobipy==12.0.3
