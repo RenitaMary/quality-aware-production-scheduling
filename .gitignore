@@ -1,0 +1,17 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Scheduler and simulator output
+output/
+*.log
+
+# Backups and temporary files
+*_backup*
+*.bak
+~$*
+
+# Gurobi licence
+gurobi.lic
